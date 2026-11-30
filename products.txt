@@ -1,0 +1,2 @@
+# One product per line: URL,TARGET_PRICE
+# TARGET_PRICE is optional — leave blank (trailing comma) to disable the alert for that product.

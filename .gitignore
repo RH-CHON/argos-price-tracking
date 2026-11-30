@@ -1,0 +1,25 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Generated data and diagnostics
+*.csv
+logs/
+screenshots/
+*.log
+*.html
+
+# Python / editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+.vscode/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
